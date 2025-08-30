@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Grocery List</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Mini Grocery List</h1>
+
+  <!-- Add Item Form -->
+  <form name="addItem">
+    <input type="text" name="itemName" placeholder="Add an item…">
+    <select name="itemType">
+      <option value="fruit">Fruit</option>
+      <option value="veg">Veg</option>
+    </select>
+    <button type="submit">Add</button>
+  </form>
+
+  <!-- Search Box -->
+  <input type="text" id="search" placeholder="Search items…">
+
+  <!-- Filter Buttons -->
+  <div class="filters">
+    <button data-filter="all">All</button>
+    <button data-filter="fruit">Fruit</button>
+    <button data-filter="veg">Veg</button>
+  </div>
+
+  <!-- Stats -->
+  <div id="stats"></div>
+
+  <!-- The List -->
+  <ul id="list"></ul>
+
+  <script src="app.js"></script>
+</body>
+</html>
